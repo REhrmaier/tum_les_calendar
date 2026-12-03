@@ -1,59 +1,5 @@
 [
   {
-    "title": "NVIDIA & Marlowe | Accelerating Biological Discovery with AI — Youssef Nashed",
-    "start": "2026-12-02T00:00:00-08:00",
-    "end": null,
-    "timezone": "America/Los_Angeles",
-    "speaker": null,
-    "affiliation": null,
-    "location": "This talk will explore the latest advances in computational protein design and structure prediction, highlighting NVIDIA technologies such as cuEquivariance and the Proteína family of models, including the latest RFdiffusion4 (RFD4)–Proteína developments. We will discuss how accelerated geometric deep learning and generative AI are enabling scalable, high-performance protein modeling and the design of novel proteins with tailored structures and functions.",
-    "online_url": null,
-    "source_name": "Stanford HAI Events Main",
-    "source_url": "https://hai.stanford.edu/events",
-    "event_url": "https://hai.stanford.edu/events",
-    "description": "2026 NVIDIA & Marlowe | Accelerating Biological Discovery with AI — Youssef Nashed Dec 02, 2026 This talk will explore the latest advances in computational protein design and structure prediction, highlighting NVIDIA technologies such as cuEquivariance and the Proteína family of models, including the latest RFdiffusion4 (RFD4)–Proteína developments. We will discuss how accelerated geometric deep learning and generative AI are enabling scalable, high-performance protein modeling and the design of novel proteins with tailored structures and functions. Bio: Youssef Nashed is a Senior Solutions Architect on NVIDIA's Healthcare and Life Sciences team. He joined NVIDIA from Bristol Myers Squibb (BMS), where he was a Senior Principal Scientist focused on machine learning and computational protein design. At BMS, Youssef led a team developing and deploying AI models for antibody discovery and development. He previously served as an Assistant Professor at Northwestern University and conducted research in structural biology at SLAC National Accelerator Laboratory at Stanford. Youssef began his career in high-performance and large-scale GPU computing at Argonne National Laboratory. His background spans computer science, mathematics, structural biology, and AI-driven protein engineering. Location: CoDa W401 Marlowe | AI + Data for Science with Leonidas Guibas Also seen in: Stanford HAI Events Main",
-    "categories": [
-      "AI",
-      "Math",
-      "Bioengineering"
-    ],
-    "score": 100,
-    "score_reasons": [
-      "source_weight:55",
-      "topic_bonus:+30:artificial intelligence",
-      "topic_bonus:+30:quantum",
-      "institution_signal:+20"
-    ],
-    "uid_seed": "Stanford HAI Events Main|NVIDIA & Marlowe | Accelerating Biological Discovery with AI — Youssef Nashed|2026-12-02T00:00:00-08:00",
-    "include": true,
-    "reject_reasons": []
-  },
-  {
-    "title": "Marlowe | AI + Data for Science with Leonidas Guibas",
-    "start": "2026-12-02T00:00:00-08:00",
-    "end": null,
-    "timezone": "America/Los_Angeles",
-    "speaker": null,
-    "affiliation": null,
-    "location": "4:30 PM - 5:30 PM",
-    "online_url": null,
-    "source_name": "Stanford HAI Events Main",
-    "source_url": "https://hai.stanford.edu/events",
-    "event_url": "https://hai.stanford.edu/events",
-    "description": "2026 Marlowe | AI + Data for Science with Leonidas Guibas Dec 02, 2026 4:30 PM - 5:30 PM Sessions run Wednesdays from 4:30–5:30 PM in CoDa E160. Each session features a different Stanford speaker; talk titles are announced by the organizers. Data Science Angèle Christin & Hannah Zeavin | Gurus, Hucksters, Entertainers: How Influencers Reshaped Social Media Seminar",
-    "categories": [
-      "AI"
-    ],
-    "score": 75,
-    "score_reasons": [
-      "source_weight:55",
-      "institution_signal:+20"
-    ],
-    "uid_seed": "Stanford HAI Events Main|Marlowe | AI + Data for Science with Leonidas Guibas|2026-12-02T00:00:00-08:00",
-    "include": true,
-    "reject_reasons": []
-  },
-  {
     "title": "Understanding Europe’s declining Forest Carbon Sink from Space",
     "start": "2026-12-02T13:00:00+01:00",
     "end": "2026-12-02T14:00:00+01:00",
@@ -77,6 +23,61 @@
       "local_bonus:+15"
     ],
     "uid_seed": "TUM IAS Wednesday Coffee Talks|02.12.2026|Understanding Europe’s declining Forest Carbon Sink from Space|TUM-IAS Fellow Prof. Dr. Cornelius Senf",
+    "include": true,
+    "reject_reasons": []
+  },
+  {
+    "title": "Model-Directed Updates for Continual Adaptation",
+    "start": "2026-12-04T14:00:00-05:00",
+    "end": "2026-12-04T16:00:00-05:00",
+    "timezone": "America/New_York",
+    "speaker": null,
+    "affiliation": null,
+    "location": null,
+    "online_url": null,
+    "source_name": "MIT CSAIL Events",
+    "source_url": "https://www.csail.mit.edu/events",
+    "event_url": "https://www.csail.mit.edu/events",
+    "description": "Model-Directed Updates for Continual Adaptation Abstract:Continual learning is a hallmark of biological intelligence. How can we build models thatkeep learning from experience over their lifetimes? In this thesis, we rethink how to approachcontinual learning by letting models decide how to update themselves. The guiding idea isthat a model should draw on what it already knows to make an update, and that the valueof that update depends on how well it serves the model on later tasks.In RL’s Razor, we show that reinforcing a model’s own successful solutions can preservemore of its prior abilities than training on expert solutions at comparable new-task accuracy.In Self-Adapting Language Models, we train a model to write its own fine-tuning data, usingperformance on a later task to judge the resulting weight update. In Dynamic Compressionin Recurrent Networks, a recurrent model learns which earlier observations to reread whennew evidence reveals what matters, making better use of its limited state. Together, theseworks explore three decisions models can make about their own updates: which solutions toreinforce, what data to train on, and which experiences to revisit. TBD Provably Efficient Algorithms for Classical and Modern Machine Learning Lichen Zhang ToC, CSAIL, Mathematics Part Of Thesis Defense 3:00 P - 4:00 P Location 32-G575",
+    "categories": [
+      "AI",
+      "Math"
+    ],
+    "score": 100,
+    "score_reasons": [
+      "source_weight:55",
+      "topic_bonus:+30:artificial intelligence",
+      "topic_bonus:+30:quantum",
+      "institution_signal:+20",
+      "penalty:-25:exam"
+    ],
+    "uid_seed": "MIT CSAIL Events|Model-Directed Updates for Continual Adaptation|2026-12-04T14:00:00-05:00",
+    "include": true,
+    "reject_reasons": []
+  },
+  {
+    "title": "Sensorimotor Foundations of Robust, Precise Manipulation",
+    "start": "2026-12-08T11:00:00-05:00",
+    "end": "2026-12-08T13:00:00-05:00",
+    "timezone": "America/New_York",
+    "speaker": null,
+    "affiliation": null,
+    "location": null,
+    "online_url": null,
+    "source_name": "MIT CSAIL Events",
+    "source_url": "https://www.csail.mit.edu/events",
+    "event_url": "https://www.csail.mit.edu/events",
+    "description": "Sensorimotor Foundations of Robust, Precise Manipulation Abstract: Foundation models are quickly becoming general-purpose, multi-task, robot manipulation systems. However, the individual behaviors in these state-of-the-art systems often lag far behind human performance in terms of their precision, robustness, and speed. Beneath every foundation model sits a sensorimotor layer consisting of contacts, actuators, and low-level behaviors specialized in handling these dynamics. Despite its ubiquity, the sensorimotor layer receives comparatively less attention in robot learning. In this thesis, I show that exploring the sensorimotor layer as a design space reveals new sources of precision, robustness, and speed for robot learning. First, on the contact side, I show that touch affords precise perception for dexterous manipulation, with tactile models learned entirely in simulation that transfer to the real world. Second, on the actuator side, I show that tuning the motor controller for learning makes policies more robust to their own errors and to the sim-to-real gap. Finally, I bring the two together in a blind assembly policy that senses contact only through how its actuators track commands. Trained entirely in simulation, the policy transfers zero-shot to a real robot, inserts pegs with millimeter-scale clearance, searches far more efficiently than scripted search, and generalizes to unseen parts better than matched visual policies. TBD HCI Seminar - Alex Kale - Rethinking How Visualization Shapes Reasoning and Decisions Alex Kale University of Chicago Part Of HCI Seminar 4:00 P - 5:00 P Location 32-D463",
+    "categories": [
+      "AI"
+    ],
+    "score": 100,
+    "score_reasons": [
+      "source_weight:55",
+      "topic_bonus:+30:artificial intelligence",
+      "institution_signal:+20"
+    ],
+    "uid_seed": "MIT CSAIL Events|Sensorimotor Foundations of Robust, Precise Manipulation|2026-12-08T11:00:00-05:00",
     "include": true,
     "reject_reasons": []
   },
@@ -418,7 +419,7 @@
   },
   {
     "title": "ZEW Mannheim",
-    "start": "2544-12-02T00:00:00+01:00",
+    "start": "2544-12-03T00:00:00+01:00",
     "end": null,
     "timezone": "Europe/Berlin",
     "speaker": "October 27, 2026, 11:30",
@@ -438,7 +439,7 @@
       "high_impact:+50",
       "local_bonus:+15"
     ],
-    "uid_seed": "TUM SEEM|ZEW Mannheim|2544-12-02T00:00:00+01:00",
+    "uid_seed": "TUM SEEM|ZEW Mannheim|2544-12-03T00:00:00+01:00",
     "include": true,
     "reject_reasons": []
   }
