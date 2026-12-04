@@ -2,40 +2,56 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:tum-les-calendar
 BEGIN:VEVENT
-DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:60\; high_impact:+50\; institution_signal:+20\nExcerpt: 21 October 2027 Peer Group Supervision Follow-Up EDI In this follow-up workshop\, you will reflect on your experiences with peer group supervision since the initial workshop\, share challenges and good practices\, and explore additional consul
-DTEND:20271020T233000Z
-DTSTART:20271020T220000Z
-SUMMARY:[Quantum] Peer Group Supervision Follow-Up
-UID:7649d7c7b35f4d1afbbaaec9@tum-les-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: MIT CSAIL Events\nSource URL: https://www.csail.mit.edu/events\nEvent URL: https://www.csail.mit.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:55\; topic_bonus:+30:artificial intelligence\; topic_bonus:+30:quantum\; institution_signal:+20\; penalty:-25:exam\nExcerpt: Model-Directed Updates for Continual Adaptation Abstract:Continual learning is a hallmark of biological intelligence. How can we build models thatkeep learning from experience over their lifetimes? In this thesis\, we rethink how to approach
+DESCRIPTION:Source: MIT CSAIL Events\nSource URL: https://www.csail.mit.edu/events\nEvent URL: https://www.csail.mit.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:55\; topic_bonus:+30:artificial intelligence\; topic_bonus:+30:quantum\; institution_signal:+20\; penalty:-25:exam\nExcerpt: Model-Directed Updates for Continual Adaptation Abstract:Continual learning is a hallmark of biological intelligence. How can we build models that keep learning from experience over their lifetimes? In this thesis\, we rethink how to approac
 DTEND:20261204T210000Z
 DTSTART:20261204T190000Z
 SUMMARY:[AI] Model-Directed Updates for Continual Adaptation
 UID:2924bde96dfd03c31c2a20eb@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:60\; topic_bonus:+30:quantum\; local_bonus:+15\nExcerpt: 8 March 2027 Mentoring Program 2027: You Belong in Quantum EDI Workshop for the Mentoring Program 2027 cohort Read More 22 March - 25 March 2027 SimQuDyn 2026 Conference Events | Conferences
-DTEND:20270308T003000Z
-DTSTART:20270307T230000Z
-SUMMARY:[Quantum] Mentoring Program 2027: You Belong in Quantum
-UID:0af94e672b26cda20872dd6d@tum-les-calendar
+DESCRIPTION:Source: TUM SEEM\nSource URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nEvent URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nOnline URL: \nSpeaker: October 27\, 2026\, 11:30\nAffiliation: Eline Schoonjans\nLocation: Playing with fire: Carbon prices and the waste management trade-off\nScore: 100\nScore reasons: source_weight:60\; high_impact:+50\; local_bonus:+15\nExcerpt: Speaker: October 27\, 2026\, 11:30. Affiliation: Eline Schoonjans. Playing with fire: Carbon prices and the waste management trade-off
+DTEND:25441204T003000Z
+LOCATION:Playing with fire: Carbon prices and the waste management trade-off
+DTSTART:25441203T230000Z
+SUMMARY:[General High Impact] ZEW Mannheim — October 27\, 2026\, 11:30
+UID:c7e1b966320847bf3ffdc473@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: 4:00 PM - 5:30 PM\nScore: 75\nScore reasons: source_weight:55\; institution_signal:+20\nExcerpt: 2026 YoungJu Jo | Data-driven Discovery and Control of Neural Computations Dec 14\, 2026 4:00 PM - 5:30 PM A Center for Neural Data Science Seminar Series Data Science CNDS Symposium 2027: Neural data science across disciplines Jan 19\, 2027
+DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 80\nScore reasons: source_weight:60\; institution_signal:+20\nExcerpt: 3 May 2027 Gender and Science: Why and How Does Their Interplay Matter? EDI Prof. Dr. Paula Irene Villa Braslavskys research explores gender\, science and technology\, the body\, biopolitics\, care\, and social inequality\, with a particular inte
+DTEND:20270502T233000Z
+DTSTART:20270502T220000Z
+SUMMARY:[Quantum] Gender and Science: Why and How Does Their Interplay Matter?
+UID:f02b43fa106a0939cb7664f5@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: 10:00 AM - 11:00 AM\nScore: 95\nScore reasons: source_weight:55\; institution_signal:+20\; online_bonus:+20\nExcerpt: 2026 Bob Sutton & Rebecca Hinds | Flattening Your Organization: How to Minimize the Mess Dec 09\, 2026 10:00 AM - 11:00 AM Stanford professor Bob Sutton and Rebecca Hinds\, head of Glean’s Work AI Institute\, have spent the past year studying
+DTEND:20261209T093000Z
+LOCATION:10:00 AM - 11:00 AM
+DTSTART:20261209T080000Z
+SUMMARY:[AI] Bob Sutton & Rebecca Hinds | Flattening Your Organization: How to Minimize the Mess
+UID:4ec73fbd97272409a2e1cf8f@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: 12:00 PM - 1:00 PM\nScore: 100\nScore reasons: source_weight:55\; topic_bonus:+30:artificial intelligence\; institution_signal:+20\nExcerpt: 2026 Annie Liang: AI and the Production of Ideas Dec 14\, 2026 12:00 PM - 1:00 PM Researchers choose how much to rely on AI and how many ideas to produce. Greater reliance lowers production costs and raises expected idea quality up to a poin
 DTEND:20261214T093000Z
-LOCATION:4:00 PM - 5:30 PM
+LOCATION:12:00 PM - 1:00 PM
 DTSTART:20261214T080000Z
-SUMMARY:[AI] YoungJu Jo | Data-driven Discovery and Control of Neural Computations
-UID:bea93299d1d87287b466c2f1@tum-les-calendar
+SUMMARY:[Finance] Annie Liang: AI and the Production of Ideas
+UID:6733b87030d1f7142a316708@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:60\; high_impact:+50\nExcerpt: 7 April 2027 Conflict Regulation and Leading Difficult Conversations in Academia EDI This interactive workshop equips doctoral researchers and postdocs with practical tools to approach challenging conversations constructively and confidentl
-DTEND:20270406T233000Z
-DTSTART:20270406T220000Z
-SUMMARY:[Quantum] Conflict Regulation and Leading Difficult Conversations in Academia
-UID:3934cd89dbb6d8bf70088fbb@tum-les-calendar
+DESCRIPTION:Source: MIT CSAIL Events\nSource URL: https://www.csail.mit.edu/events\nEvent URL: https://www.csail.mit.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:55\; topic_bonus:+30:artificial intelligence\; institution_signal:+20\nExcerpt: Sensorimotor Foundations of Robust\, Precise Manipulation Abstract: Foundation models are quickly becoming general-purpose\, multi-task\, robot manipulation systems. However\, the individual behaviors in these state-of-the-art systems often lag
+DTEND:20261208T180000Z
+DTSTART:20261208T160000Z
+SUMMARY:[AI] Sensorimotor Foundations of Robust\, Precise Manipulation
+UID:423bf5bef2daf4f140ab070c@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:60\; high_impact:+50\; institution_signal:+20\nExcerpt: 21 October 2027 Peer Group Supervision Follow-Up EDI In this follow-up workshop\, you will reflect on your experiences with peer group supervision since the initial workshop\, share challenges and good practices\, and explore additional consul
+DTEND:20271020T233000Z
+DTSTART:20271020T220000Z
+SUMMARY:[Quantum] Peer Group Supervision Follow-Up
+UID:7649d7c7b35f4d1afbbaaec9@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: The\nScore: 75\nScore reasons: source_weight:55\; institution_signal:+20\nExcerpt: 2027 2027 Conference on Physics and AI (PhyStat 2027) May 24\, 2027 The Center for Decoding the Universe brings together researchers across scientific disciplines to answer the biggest questions about our Universe by leveraging complex data
@@ -46,6 +62,21 @@ SUMMARY:[AI] 2027 Conference on Physics and AI (PhyStat 2027)
 UID:651a6d02b1cd1148ade842b3@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 80\nScore reasons: source_weight:60\; institution_signal:+20\nExcerpt: 11 February 2027 Mentoring Program 2027: Kick-Off Workshop EDI Workshop for the Mentoring Program 2027 cohort. Read More 15 February 2027 Inclusive Leadership EDI In this interactive workshop\, participants will explore how unconscious bias\,
+DTEND:20270211T003000Z
+DTSTART:20270210T230000Z
+SUMMARY:[Quantum] Mentoring Program 2027: Kick-Off Workshop
+UID:438bf6640cfb38aa6b7a34eb@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: 4:00 PM - 5:30 PM\nScore: 75\nScore reasons: source_weight:55\; institution_signal:+20\nExcerpt: 2026 YoungJu Jo | Data-driven Discovery and Control of Neural Computations Dec 14\, 2026 4:00 PM - 5:30 PM A Center for Neural Data Science Seminar Series Data Science CNDS Symposium 2027: Neural data science across disciplines Jan 19\, 2027
+DTEND:20261214T093000Z
+LOCATION:4:00 PM - 5:30 PM
+DTSTART:20261214T080000Z
+SUMMARY:[AI] YoungJu Jo | Data-driven Discovery and Control of Neural Computations
+UID:bea93299d1d87287b466c2f1@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 80\nScore reasons: source_weight:60\; institution_signal:+20\nExcerpt: 10 June 2027 Peer Group Supervision â Developing Solutions Together and Strengthening Reflective Skills EDI In this workshop\, you will become familiar with the concept\, structure and roles of peer group supervision and put the method into
 DTEND:20270609T233000Z
 DTSTART:20270609T220000Z
@@ -53,11 +84,34 @@ SUMMARY:[Quantum] Peer Group Supervision â Developing Solutions Together an
 UID:4eb53ee8b3e991ecfa468f65@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 80\nScore reasons: source_weight:60\; institution_signal:+20\nExcerpt: 3 May 2027 Gender and Science: Why and How Does Their Interplay Matter? EDI Prof. Dr. Paula Irene Villa Braslavskys research explores gender\, science and technology\, the body\, biopolitics\, care\, and social inequality\, with a particular inte
-DTEND:20270502T233000Z
-DTSTART:20270502T220000Z
-SUMMARY:[Quantum] Gender and Science: Why and How Does Their Interplay Matter?
-UID:f02b43fa106a0939cb7664f5@tum-les-calendar
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270304
+DESCRIPTION:Source: TUM MEP Termine\nSource URL: https://www.mep.tum.de/mep/aktuelles/termine/\nEvent URL: https://www.mep.tum.de/mep/aktuelles/termine/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: TUM MEP\nScore: 75\nScore reasons: source_weight:60\; local_bonus:+15\nExcerpt: Wir laden Sie ein\, bei den nächsten Veranstaltungen des MEP dabei zu sein.
+LOCATION:TUM MEP
+SUMMARY:[General High Impact] EINLADUNG: 11. Wissenstransfer der Geothermie-Allianz Bayern
+UID:e308b0d22a7d858ae805fc83@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: TUM SEEM\nSource URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nEvent URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nOnline URL: \nSpeaker: Daniel Phaneuf\nAffiliation: University of Wisconsin–Madison\nLocation: ifo Institute\, Think Tank\nScore: 75\nScore reasons: source_weight:60\; local_bonus:+15\nExcerpt: Speaker: Daniel Phaneuf. Affiliation: University of Wisconsin–Madison. ifo Institute\, Think Tank
+DTEND:20261209T100000Z
+LOCATION:ifo Institute\, Think Tank
+DTSTART:20261209T083000Z
+SUMMARY:[General High Impact] Gross external damages of water pollution in the United States — Daniel Phaneuf
+UID:3f9d4a9be9de2d78d79596ed@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:60\; topic_bonus:+30:quantum\; local_bonus:+15\nExcerpt: 8 March 2027 Mentoring Program 2027: You Belong in Quantum EDI Workshop for the Mentoring Program 2027 cohort Read More 22 March - 25 March 2027 SimQuDyn 2026 Conference Events | Conferences
+DTEND:20270308T003000Z
+DTSTART:20270307T230000Z
+SUMMARY:[Quantum] Mentoring Program 2027: You Belong in Quantum
+UID:0af94e672b26cda20872dd6d@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:60\; high_impact:+50\nExcerpt: 7 April 2027 Conflict Regulation and Leading Difficult Conversations in Academia EDI This interactive workshop equips doctoral researchers and postdocs with practical tools to approach challenging conversations constructively and confidentl
+DTEND:20270406T233000Z
+DTSTART:20270406T220000Z
+SUMMARY:[Quantum] Conflict Regulation and Leading Difficult Conversations in Academia
+UID:3934cd89dbb6d8bf70088fbb@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:60\; high_impact:+50\; institution_signal:+20\nExcerpt: 20 July 2027 Wellbeing: Supporting Ourselves and Others EDI This interactive workshop helps PhD researchers and postdocs build practical tools for managing their own mental and emotional wellbeing while supporting students\, peers\, and colle
@@ -74,22 +128,6 @@ SUMMARY:[Quantum] SimQuDyn 2026 Conference
 UID:92ff555fe03701871eb6a9bc@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Source: TUM IAS Wednesday Coffee Talks\nSource URL: https://www.ias.tum.de/ias/news-events-insights/events/tum-ias-wednesday-coffee-talks/\nEvent URL: https://www.ias.tum.de/ias/news-events-insights/events/tum-ias-wednesday-coffee-talks/\nOnline URL: https://www.ias.tum.de/ias/news-events-insights/events/tum-ias-wednesday-coffee-talks/\nSpeaker: TUM-IAS Fellow Prof. Dr. Cornelius Senf\nAffiliation: \nLocation: Online\nScore: 100\nScore reasons: source_weight:65\; institution_signal:+20\; online_bonus:+20\; local_bonus:+15\nExcerpt: Scientists Meet Scientists – TUM-IAS Wednesday Coffee Talk by TUM-IAS Fellow Prof. Dr. Cornelius Senf on “Understanding Europe’s declining Forest Carbon Sink from Space”
-DTEND:20261202T130000Z
-LOCATION:Online
-DTSTART:20261202T120000Z
-SUMMARY:[General High Impact] Understanding Europe’s declining Forest Carbon Sink from Space — TUM-IAS Fellow Prof. Dr. Cornelius Senf
-UID:e99b88699b64a5fea4abd5c0@tum-les-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: TUM SEEM\nSource URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nEvent URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nOnline URL: \nSpeaker: Daniel Phaneuf\nAffiliation: University of Wisconsin–Madison\nLocation: ifo Institute\, Think Tank\nScore: 75\nScore reasons: source_weight:60\; local_bonus:+15\nExcerpt: Speaker: Daniel Phaneuf. Affiliation: University of Wisconsin–Madison. ifo Institute\, Think Tank
-DTEND:20261209T120000Z
-LOCATION:ifo Institute\, Think Tank
-DTSTART:20261209T103000Z
-SUMMARY:[General High Impact] Gross external damages of water pollution in the United States — Daniel Phaneuf
-UID:a2fd52988d5a0823a50bc248@tum-les-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:60\; topic_bonus:+30:quantum\; institution_signal:+20\; local_bonus:+15\; penalty:-15:weak_title_no_speaker\nExcerpt: 15 February 2027 Inclusive Leadership EDI In this interactive workshop\, participants will explore how unconscious bias\, privilege\, and structural inequalities influence everyday experiences in academia. Read More 8 March 2027 Mentoring Prog
 DTEND:20270215T003000Z
 DTSTART:20270214T230000Z
@@ -97,33 +135,11 @@ SUMMARY:[Quantum] Inclusive Leadership
 UID:9ae86331ea3b5460e7711c29@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 80\nScore reasons: source_weight:60\; institution_signal:+20\nExcerpt: 11 February 2027 Mentoring Program 2027: Kick-Off Workshop EDI Workshop for the Mentoring Program 2027 cohort. Read More 15 February 2027 Inclusive Leadership EDI In this interactive workshop\, participants will explore how unconscious bias\,
-DTEND:20270211T003000Z
-DTSTART:20270210T230000Z
-SUMMARY:[Quantum] Mentoring Program 2027: Kick-Off Workshop
-UID:438bf6640cfb38aa6b7a34eb@tum-les-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270302
-DTEND;VALUE=DATE:20270304
-DESCRIPTION:Source: TUM MEP Termine\nSource URL: https://www.mep.tum.de/mep/aktuelles/termine/\nEvent URL: https://www.mep.tum.de/mep/aktuelles/termine/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: TUM MEP\nScore: 75\nScore reasons: source_weight:60\; local_bonus:+15\nExcerpt: Wir laden Sie ein\, bei den nächsten Veranstaltungen des MEP dabei zu sein.
-LOCATION:TUM MEP
-SUMMARY:[General High Impact] EINLADUNG: 11. Wissenstransfer der Geothermie-Allianz Bayern
-UID:e308b0d22a7d858ae805fc83@tum-les-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: TUM SEEM\nSource URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nEvent URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nOnline URL: \nSpeaker: October 27\, 2026\, 11:30\nAffiliation: Eline Schoonjans\nLocation: Playing with fire: Carbon prices and the waste management trade-off\nScore: 100\nScore reasons: source_weight:60\; high_impact:+50\; local_bonus:+15\nExcerpt: Speaker: October 27\, 2026\, 11:30. Affiliation: Eline Schoonjans. Playing with fire: Carbon prices and the waste management trade-off
-DTEND:25441203T003000Z
-LOCATION:Playing with fire: Carbon prices and the waste management trade-off
-DTSTART:25441202T230000Z
-SUMMARY:[General High Impact] ZEW Mannheim — October 27\, 2026\, 11:30
-UID:a0f1d220f7d7553755d77edf@tum-les-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: MIT CSAIL Events\nSource URL: https://www.csail.mit.edu/events\nEvent URL: https://www.csail.mit.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:55\; topic_bonus:+30:artificial intelligence\; institution_signal:+20\nExcerpt: Sensorimotor Foundations of Robust\, Precise Manipulation Abstract: Foundation models are quickly becoming general-purpose\, multi-task\, robot manipulation systems. However\, the individual behaviors in these state-of-the-art systems often lag
-DTEND:20261208T180000Z
-DTSTART:20261208T160000Z
-SUMMARY:[AI] Sensorimotor Foundations of Robust\, Precise Manipulation
-UID:423bf5bef2daf4f140ab070c@tum-les-calendar
+DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: 09\nScore: 95\nScore reasons: source_weight:55\; institution_signal:+20\; online_bonus:+20\nExcerpt: Stanford professor Bob Sutton and Rebecca Hinds\, head of Glean’s Work AI Institute\, have spent the past year studying how leaders are tackling organizational design challenges\, and flattening came up again and again. In this webinar\, Sutton
+DTEND:20271204T093000Z
+LOCATION:09
+DTSTART:20271204T080000Z
+SUMMARY:[AI] This is a free Stanford webinar.
+UID:19b5762217cac188f12bc18c@tum-les-calendar
 END:VEVENT
 END:VCALENDAR

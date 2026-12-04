@@ -1,32 +1,5 @@
 [
   {
-    "title": "Understanding Europe’s declining Forest Carbon Sink from Space",
-    "start": "2026-12-02T13:00:00+01:00",
-    "end": "2026-12-02T14:00:00+01:00",
-    "timezone": "Europe/Berlin",
-    "speaker": "TUM-IAS Fellow Prof. Dr. Cornelius Senf",
-    "affiliation": null,
-    "location": "Online",
-    "online_url": "https://www.ias.tum.de/ias/news-events-insights/events/tum-ias-wednesday-coffee-talks/",
-    "source_name": "TUM IAS Wednesday Coffee Talks",
-    "source_url": "https://www.ias.tum.de/ias/news-events-insights/events/tum-ias-wednesday-coffee-talks/",
-    "event_url": "https://www.ias.tum.de/ias/news-events-insights/events/tum-ias-wednesday-coffee-talks/",
-    "description": "Scientists Meet Scientists – TUM-IAS Wednesday Coffee Talk by TUM-IAS Fellow Prof. Dr. Cornelius Senf on “Understanding Europe’s declining Forest Carbon Sink from Space”",
-    "categories": [
-      "General High Impact"
-    ],
-    "score": 100,
-    "score_reasons": [
-      "source_weight:65",
-      "institution_signal:+20",
-      "online_bonus:+20",
-      "local_bonus:+15"
-    ],
-    "uid_seed": "TUM IAS Wednesday Coffee Talks|02.12.2026|Understanding Europe’s declining Forest Carbon Sink from Space|TUM-IAS Fellow Prof. Dr. Cornelius Senf",
-    "include": true,
-    "reject_reasons": []
-  },
-  {
     "title": "Model-Directed Updates for Continual Adaptation",
     "start": "2026-12-04T14:00:00-05:00",
     "end": "2026-12-04T16:00:00-05:00",
@@ -38,7 +11,7 @@
     "source_name": "MIT CSAIL Events",
     "source_url": "https://www.csail.mit.edu/events",
     "event_url": "https://www.csail.mit.edu/events",
-    "description": "Model-Directed Updates for Continual Adaptation Abstract:Continual learning is a hallmark of biological intelligence. How can we build models thatkeep learning from experience over their lifetimes? In this thesis, we rethink how to approachcontinual learning by letting models decide how to update themselves. The guiding idea isthat a model should draw on what it already knows to make an update, and that the valueof that update depends on how well it serves the model on later tasks.In RL’s Razor, we show that reinforcing a model’s own successful solutions can preservemore of its prior abilities than training on expert solutions at comparable new-task accuracy.In Self-Adapting Language Models, we train a model to write its own fine-tuning data, usingperformance on a later task to judge the resulting weight update. In Dynamic Compressionin Recurrent Networks, a recurrent model learns which earlier observations to reread whennew evidence reveals what matters, making better use of its limited state. Together, theseworks explore three decisions models can make about their own updates: which solutions toreinforce, what data to train on, and which experiences to revisit. TBD Provably Efficient Algorithms for Classical and Modern Machine Learning Lichen Zhang ToC, CSAIL, Mathematics Part Of Thesis Defense 3:00 P - 4:00 P Location 32-G575",
+    "description": "Model-Directed Updates for Continual Adaptation Abstract:Continual learning is a hallmark of biological intelligence. How can we build models that keep learning from experience over their lifetimes? In this thesis, we rethink how to approach continual learning by letting models decide how to update themselves. The guiding idea is that a model should draw on what it already knows to make an update, and that the value of that update depends on how well it serves the model on later tasks.In RL’s Razor, we show that reinforcing a model’s own successful solutions can preserve more of its prior abilities than training on expert solutions at comparable new-task accuracy. In Self-Adapting Language Models, we train a model to write its own fine-tuning data, using performance on a later task to judge the resulting weight update. In Dynamic Compression in Recurrent Networks, a recurrent model learns which earlier observations to reread when new evidence reveals what matters, making better use of its limited state.Together, these works explore three decisions models can make about their own updates: which solutions to reinforce, what data to train on, and which experiences to revisit. TBD Provably Efficient Algorithms for Classical and Modern Machine Learning Lichen Zhang ToC, CSAIL, Mathematics Part Of Thesis Defense 3:00 P - 4:00 P Location 32-G575",
     "categories": [
       "AI",
       "Math"
@@ -82,8 +55,34 @@
     "reject_reasons": []
   },
   {
+    "title": "Bob Sutton & Rebecca Hinds | Flattening Your Organization: How to Minimize the Mess",
+    "start": "2026-12-09T00:00:00-08:00",
+    "end": null,
+    "timezone": "America/Los_Angeles",
+    "speaker": null,
+    "affiliation": null,
+    "location": "10:00 AM - 11:00 AM",
+    "online_url": null,
+    "source_name": "Stanford HAI Events Main",
+    "source_url": "https://hai.stanford.edu/events",
+    "event_url": "https://hai.stanford.edu/events",
+    "description": "2026 Bob Sutton & Rebecca Hinds | Flattening Your Organization: How to Minimize the Mess Dec 09, 2026 10:00 AM - 11:00 AM Stanford professor Bob Sutton and Rebecca Hinds, head of Glean’s Work AI Institute, have spent the past year studying how leaders are tackling organizational design challenges, and flattening came up again and again. In this webinar, Sutton and Hinds will share the flattening pitfalls they’ve found and five ways you can avoid them. This is a free Stanford webinar. Automation Workforce, Labor",
+    "categories": [
+      "AI"
+    ],
+    "score": 95,
+    "score_reasons": [
+      "source_weight:55",
+      "institution_signal:+20",
+      "online_bonus:+20"
+    ],
+    "uid_seed": "Stanford HAI Events Main|Bob Sutton & Rebecca Hinds | Flattening Your Organization: How to Minimize the Mess|2026-12-09T00:00:00-08:00",
+    "include": true,
+    "reject_reasons": []
+  },
+  {
     "title": "Gross external damages of water pollution in the United States",
-    "start": "2026-12-09T11:30:00+01:00",
+    "start": "2026-12-09T09:30:00+01:00",
     "end": null,
     "timezone": "Europe/Berlin",
     "speaker": "Daniel Phaneuf",
@@ -102,7 +101,34 @@
       "source_weight:60",
       "local_bonus:+15"
     ],
-    "uid_seed": "TUM SEEM|Gross external damages of water pollution in the United States|2026-12-09T11:30:00+01:00",
+    "uid_seed": "TUM SEEM|Gross external damages of water pollution in the United States|2026-12-09T09:30:00+01:00",
+    "include": true,
+    "reject_reasons": []
+  },
+  {
+    "title": "Annie Liang: AI and the Production of Ideas",
+    "start": "2026-12-14T00:00:00-08:00",
+    "end": null,
+    "timezone": "America/Los_Angeles",
+    "speaker": null,
+    "affiliation": null,
+    "location": "12:00 PM - 1:00 PM",
+    "online_url": null,
+    "source_name": "Stanford HAI Events Main",
+    "source_url": "https://hai.stanford.edu/events",
+    "event_url": "https://hai.stanford.edu/events",
+    "description": "2026 Annie Liang: AI and the Production of Ideas Dec 14, 2026 12:00 PM - 1:00 PM Researchers choose how much to rely on AI and how many ideas to produce. Greater reliance lowers production costs and raises expected idea quality up to a point, but makes ideas more correlated. Machine Learning Industry, Innovation Economy, Markets",
+    "categories": [
+      "Finance",
+      "AI"
+    ],
+    "score": 100,
+    "score_reasons": [
+      "source_weight:55",
+      "topic_bonus:+30:artificial intelligence",
+      "institution_signal:+20"
+    ],
+    "uid_seed": "Stanford HAI Events Main|Annie Liang: AI and the Production of Ideas|2026-12-14T00:00:00-08:00",
     "include": true,
     "reject_reasons": []
   },
@@ -418,8 +444,34 @@
     "reject_reasons": []
   },
   {
+    "title": "This is a free Stanford webinar.",
+    "start": "2027-12-04T00:00:00-08:00",
+    "end": null,
+    "timezone": "America/Los_Angeles",
+    "speaker": null,
+    "affiliation": null,
+    "location": "09",
+    "online_url": null,
+    "source_name": "Stanford HAI Events Main",
+    "source_url": "https://hai.stanford.edu/events",
+    "event_url": "https://hai.stanford.edu/events",
+    "description": "Stanford professor Bob Sutton and Rebecca Hinds, head of Glean’s Work AI Institute, have spent the past year studying how leaders are tackling organizational design challenges, and flattening came up again and again. In this webinar, Sutton and Hinds will share the flattening pitfalls they’ve found and five ways you can avoid them. This is a free Stanford webinar. December 09 2026 Bob Sutton & Rebecca Hinds | Flattening Your Organization: How to Minimize the Mess Dec 09, 2026 10:00 AM - 11:00 AM",
+    "categories": [
+      "AI"
+    ],
+    "score": 95,
+    "score_reasons": [
+      "source_weight:55",
+      "institution_signal:+20",
+      "online_bonus:+20"
+    ],
+    "uid_seed": "Stanford HAI Events Main|This is a free Stanford webinar.|2027-12-04T00:00:00-08:00",
+    "include": true,
+    "reject_reasons": []
+  },
+  {
     "title": "ZEW Mannheim",
-    "start": "2544-12-03T00:00:00+01:00",
+    "start": "2544-12-04T00:00:00+01:00",
     "end": null,
     "timezone": "Europe/Berlin",
     "speaker": "October 27, 2026, 11:30",
@@ -439,7 +491,7 @@
       "high_impact:+50",
       "local_bonus:+15"
     ],
-    "uid_seed": "TUM SEEM|ZEW Mannheim|2544-12-03T00:00:00+01:00",
+    "uid_seed": "TUM SEEM|ZEW Mannheim|2544-12-04T00:00:00+01:00",
     "include": true,
     "reject_reasons": []
   }
