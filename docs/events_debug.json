@@ -1,34 +1,5 @@
 [
   {
-    "title": "Model-Directed Updates for Continual Adaptation",
-    "start": "2026-12-04T14:00:00-05:00",
-    "end": "2026-12-04T16:00:00-05:00",
-    "timezone": "America/New_York",
-    "speaker": null,
-    "affiliation": null,
-    "location": null,
-    "online_url": null,
-    "source_name": "MIT CSAIL Events",
-    "source_url": "https://www.csail.mit.edu/events",
-    "event_url": "https://www.csail.mit.edu/events",
-    "description": "Model-Directed Updates for Continual Adaptation Abstract:Continual learning is a hallmark of biological intelligence. How can we build models that keep learning from experience over their lifetimes? In this thesis, we rethink how to approach continual learning by letting models decide how to update themselves. The guiding idea is that a model should draw on what it already knows to make an update, and that the value of that update depends on how well it serves the model on later tasks.In RL’s Razor, we show that reinforcing a model’s own successful solutions can preserve more of its prior abilities than training on expert solutions at comparable new-task accuracy. In Self-Adapting Language Models, we train a model to write its own fine-tuning data, using performance on a later task to judge the resulting weight update. In Dynamic Compression in Recurrent Networks, a recurrent model learns which earlier observations to reread when new evidence reveals what matters, making better use of its limited state.Together, these works explore three decisions models can make about their own updates: which solutions to reinforce, what data to train on, and which experiences to revisit. TBD Provably Efficient Algorithms for Classical and Modern Machine Learning Lichen Zhang ToC, CSAIL, Mathematics Part Of Thesis Defense 3:00 P - 4:00 P Location 32-G575",
-    "categories": [
-      "AI",
-      "Math"
-    ],
-    "score": 100,
-    "score_reasons": [
-      "source_weight:55",
-      "topic_bonus:+30:artificial intelligence",
-      "topic_bonus:+30:quantum",
-      "institution_signal:+20",
-      "penalty:-25:exam"
-    ],
-    "uid_seed": "MIT CSAIL Events|Model-Directed Updates for Continual Adaptation|2026-12-04T14:00:00-05:00",
-    "include": true,
-    "reject_reasons": []
-  },
-  {
     "title": "Sensorimotor Foundations of Robust, Precise Manipulation",
     "start": "2026-12-08T11:00:00-05:00",
     "end": "2026-12-08T13:00:00-05:00",
@@ -445,7 +416,7 @@
   },
   {
     "title": "This is a free Stanford webinar.",
-    "start": "2027-12-04T00:00:00-08:00",
+    "start": "2027-12-05T00:00:00-08:00",
     "end": null,
     "timezone": "America/Los_Angeles",
     "speaker": null,
@@ -465,13 +436,13 @@
       "institution_signal:+20",
       "online_bonus:+20"
     ],
-    "uid_seed": "Stanford HAI Events Main|This is a free Stanford webinar.|2027-12-04T00:00:00-08:00",
+    "uid_seed": "Stanford HAI Events Main|This is a free Stanford webinar.|2027-12-05T00:00:00-08:00",
     "include": true,
     "reject_reasons": []
   },
   {
     "title": "ZEW Mannheim",
-    "start": "2544-12-04T00:00:00+01:00",
+    "start": "2544-12-05T00:00:00+01:00",
     "end": null,
     "timezone": "Europe/Berlin",
     "speaker": "October 27, 2026, 11:30",
@@ -491,7 +462,7 @@
       "high_impact:+50",
       "local_bonus:+15"
     ],
-    "uid_seed": "TUM SEEM|ZEW Mannheim|2544-12-04T00:00:00+01:00",
+    "uid_seed": "TUM SEEM|ZEW Mannheim|2544-12-05T00:00:00+01:00",
     "include": true,
     "reject_reasons": []
   }
