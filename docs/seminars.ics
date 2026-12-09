@@ -2,6 +2,14 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:tum-les-calendar
 BEGIN:VEVENT
+DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: 09\nScore: 95\nScore reasons: source_weight:55\; institution_signal:+20\; online_bonus:+20\nExcerpt: Stanford professor Bob Sutton and Rebecca Hinds\, head of Glean’s Work AI Institute\, have spent the past year studying how leaders are tackling organizational design challenges\, and flattening came up again and again. In this webinar\, Sutton
+DTEND:20271209T093000Z
+LOCATION:09
+DTSTART:20271209T080000Z
+SUMMARY:[AI] This is a free Stanford webinar.
+UID:468511f2f9a7142555df03ad@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 80\nScore reasons: source_weight:60\; institution_signal:+20\nExcerpt: 3 May 2027 Gender and Science: Why and How Does Their Interplay Matter? EDI Prof. Dr. Paula Irene Villa Braslavskys research explores gender\, science and technology\, the body\, biopolitics\, care\, and social inequality\, with a particular inte
 DTEND:20270502T233000Z
 DTSTART:20270502T220000Z
@@ -9,12 +17,12 @@ SUMMARY:[Quantum] Gender and Science: Why and How Does Their Interplay Matter?
 UID:f02b43fa106a0939cb7664f5@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: 10:00 AM - 11:00 AM\nScore: 95\nScore reasons: source_weight:55\; institution_signal:+20\; online_bonus:+20\nExcerpt: 2026 Bob Sutton & Rebecca Hinds | Flattening Your Organization: How to Minimize the Mess Dec 09\, 2026 10:00 AM - 11:00 AM Stanford professor Bob Sutton and Rebecca Hinds\, head of Glean’s Work AI Institute\, have spent the past year studying
-DTEND:20261209T093000Z
-LOCATION:10:00 AM - 11:00 AM
-DTSTART:20261209T080000Z
-SUMMARY:[AI] Bob Sutton & Rebecca Hinds | Flattening Your Organization: How to Minimize the Mess
-UID:4ec73fbd97272409a2e1cf8f@tum-les-calendar
+DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: February\nScore: 75\nScore reasons: source_weight:55\; institution_signal:+20\nExcerpt: Sessions run Wednesdays from 4:30–5:30 PM in CoDa E160. Each session features a different Stanford speaker\; talk titles are announced by the organizers. Marlowe | AI + Data for Science with Emily B. Fox Feb 10\, 2027 February 10 2027 Session
+DTEND:20270210T093000Z
+LOCATION:February
+DTSTART:20270210T080000Z
+SUMMARY:[AI] Marlowe | AI + Data for Science with Emily B. Fox
+UID:507818cd6d6b7a0d9cef23fd@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: 12:00 PM - 1:00 PM\nScore: 100\nScore reasons: source_weight:55\; topic_bonus:+30:artificial intelligence\; institution_signal:+20\nExcerpt: 2026 Annie Liang: AI and the Production of Ideas Dec 14\, 2026 12:00 PM - 1:00 PM Researchers choose how much to rely on AI and how many ideas to produce. Greater reliance lowers production costs and raises expected idea quality up to a poin
@@ -47,28 +55,28 @@ SUMMARY:[Quantum] Mentoring Program 2027: Kick-Off Workshop
 UID:438bf6640cfb38aa6b7a34eb@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: 09\nScore: 95\nScore reasons: source_weight:55\; institution_signal:+20\; online_bonus:+20\nExcerpt: Stanford professor Bob Sutton and Rebecca Hinds\, head of Glean’s Work AI Institute\, have spent the past year studying how leaders are tackling organizational design challenges\, and flattening came up again and again. In this webinar\, Sutton
-DTEND:20271208T093000Z
-LOCATION:09
-DTSTART:20271208T080000Z
-SUMMARY:[AI] This is a free Stanford webinar.
-UID:8a51f96faa9cdda077c67bc9@tum-les-calendar
+DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: Computational Cameras from Chromatic Behaviors\nScore: 75\nScore reasons: source_weight:55\; institution_signal:+20\nExcerpt: 2027 Marlowe | AI + Data for Science with Emma Alexander Jan 27\, 2027 Computational Cameras from Chromatic Behaviors Different animals see different colors using different principles\, and in many cases we don’t know what they’re doing or wh
+DTEND:20270127T093000Z
+LOCATION:Computational Cameras from Chromatic Behaviors
+DTSTART:20270127T080000Z
+SUMMARY:[AI] Marlowe | AI + Data for Science with Emma Alexander
+UID:ecac30e80884fcba34d65d50@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Source: TUM SEEM\nSource URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nEvent URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nOnline URL: \nSpeaker: October 27\, 2026\, 11:30\nAffiliation: Eline Schoonjans\nLocation: Playing with fire: Carbon prices and the waste management trade-off\nScore: 100\nScore reasons: source_weight:60\; high_impact:+50\; local_bonus:+15\nExcerpt: Speaker: October 27\, 2026\, 11:30. Affiliation: Eline Schoonjans. Playing with fire: Carbon prices and the waste management trade-off
-DTEND:25441208T003000Z
-LOCATION:Playing with fire: Carbon prices and the waste management trade-off
-DTSTART:25441207T230000Z
-SUMMARY:[General High Impact] ZEW Mannheim — October 27\, 2026\, 11:30
-UID:175006d3870b31dab910f608@tum-les-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: 4:00 PM - 5:30 PM\nScore: 75\nScore reasons: source_weight:55\; institution_signal:+20\nExcerpt: 2026 YoungJu Jo | Data-driven Discovery and Control of Neural Computations Dec 14\, 2026 4:00 PM - 5:30 PM A Center for Neural Data Science Seminar Series Data Science CNDS Symposium 2027: Neural data science across disciplines Jan 19\, 2027
+DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: 4:00 PM - 5:30 PM\nScore: 75\nScore reasons: source_weight:55\; institution_signal:+20\nExcerpt: 2026 YoungJu Jo | Data-driven Discovery and Control of Neural Computations Dec 14\, 2026 4:00 PM - 5:30 PM A Center for Neural Data Science Seminar Series Data Science Marlowe | AI + Data for Science with Michael Frank Jan 06\, 2027
 DTEND:20261214T093000Z
 LOCATION:4:00 PM - 5:30 PM
 DTSTART:20261214T080000Z
 SUMMARY:[AI] YoungJu Jo | Data-driven Discovery and Control of Neural Computations
 UID:bea93299d1d87287b466c2f1@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: January\nScore: 75\nScore reasons: source_weight:55\; institution_signal:+20\nExcerpt: Sessions run Wednesdays from 4:30–5:30 PM in CoDa E160. Each session features a different Stanford speaker\; talk titles are announced by the organizers. Marlowe | AI + Data for Science with E.J. Chichilnisky Jan 13\, 2027 January 13 2027 Ses
+DTEND:20270113T093000Z
+LOCATION:January
+DTSTART:20270113T080000Z
+SUMMARY:[AI] Marlowe | AI + Data for Science with E.J. Chichilnisky
+UID:b819ccb6acbd3d5e1db05a49@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 80\nScore reasons: source_weight:60\; institution_signal:+20\nExcerpt: 10 June 2027 Peer Group Supervision â Developing Solutions Together and Strengthening Reflective Skills EDI In this workshop\, you will become familiar with the concept\, structure and roles of peer group supervision and put the method into
@@ -93,12 +101,12 @@ SUMMARY:[Math] Tutte’s Embedding Theorem in All Dimensions
 UID:e85e3e39ba6268fdbfeb7b28@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Source: TUM SEEM\nSource URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nEvent URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nOnline URL: \nSpeaker: Daniel Phaneuf\nAffiliation: University of Wisconsin–Madison\nLocation: ifo Institute\, Think Tank\nScore: 75\nScore reasons: source_weight:60\; local_bonus:+15\nExcerpt: Speaker: Daniel Phaneuf. Affiliation: University of Wisconsin–Madison. ifo Institute\, Think Tank
-DTEND:20261209T100000Z
-LOCATION:ifo Institute\, Think Tank
-DTSTART:20261209T083000Z
-SUMMARY:[General High Impact] Gross external damages of water pollution in the United States — Daniel Phaneuf
-UID:3f9d4a9be9de2d78d79596ed@tum-les-calendar
+DESCRIPTION:Source: TUM SEEM\nSource URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nEvent URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nOnline URL: \nSpeaker: October 27\, 2026\, 11:30\nAffiliation: Eline Schoonjans\nLocation: Playing with fire: Carbon prices and the waste management trade-off\nScore: 100\nScore reasons: source_weight:60\; high_impact:+50\; local_bonus:+15\nExcerpt: Speaker: October 27\, 2026\, 11:30. Affiliation: Eline Schoonjans. Playing with fire: Carbon prices and the waste management trade-off
+DTEND:25441209T003000Z
+LOCATION:Playing with fire: Carbon prices and the waste management trade-off
+DTSTART:25441208T230000Z
+SUMMARY:[General High Impact] ZEW Mannheim — October 27\, 2026\, 11:30
+UID:61ca2e0f795b2e9786487bed@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Source: MIT CSAIL Events\nSource URL: https://www.csail.mit.edu/events\nEvent URL: https://www.csail.mit.edu/events\nOnline URL: https://www.csail.mit.edu/events\nSpeaker: \nAffiliation: \nLocation: \nScore: 70\nScore reasons: source_weight:55\; institution_signal:+20\; online_bonus:+20\; penalty:-25:exam\nExcerpt: Interpreting and Improving Diffusion Models Abstract:In this talk\, I argue that combining simple mathematical models with real deep neural networks builds intuition that leads directly to better&nbsp\; generative algorithms. Across four part
@@ -115,11 +123,35 @@ SUMMARY:[Quantum] Mentoring Program 2027: You Belong in Quantum
 UID:0af94e672b26cda20872dd6d@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: Sessions run Wednesdays from 4:30–5:30 PM in CoDa E160. Each session features a different Stanford speaker\; talk titles are announced by the organizers.\nScore: 75\nScore reasons: source_weight:55\; institution_signal:+20\nExcerpt: 2027 Marlowe | AI + Data for Science with Ben Domingue Jan 20\, 2027 Sessions run Wednesdays from 4:30–5:30 PM in CoDa E160. Each session features a different Stanford speaker\; talk titles are announced by the organizers. Marlowe | AI + Data
+DTEND:20270120T093000Z
+LOCATION:Sessions run Wednesdays from 4:30–5:30 PM in CoDa E160. Each session features a different Stanford speaker\; talk titles are announced by the organizers.
+DTSTART:20270120T080000Z
+SUMMARY:[AI] Marlowe | AI + Data for Science with Ben Domingue
+UID:70675a4e4abb0cfdb3c00aa8@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:60\; high_impact:+50\nExcerpt: 7 April 2027 Conflict Regulation and Leading Difficult Conversations in Academia EDI This interactive workshop equips doctoral researchers and postdocs with practical tools to approach challenging conversations constructively and confidentl
 DTEND:20270406T233000Z
 DTSTART:20270406T220000Z
 SUMMARY:[Quantum] Conflict Regulation and Leading Difficult Conversations in Academia
 UID:3934cd89dbb6d8bf70088fbb@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: February\nScore: 75\nScore reasons: source_weight:55\; institution_signal:+20\nExcerpt: Sessions run Wednesdays from 4:30–5:30 PM in CoDa E160. Each session features a different Stanford speaker\; talk titles are announced by the organizers. Marlowe | AI + Data for Science with Russ Poldrack Feb 24\, 2027 February 24 2027 Sessio
+DTEND:20270224T093000Z
+LOCATION:February
+DTSTART:20270224T080000Z
+SUMMARY:[AI] Marlowe | AI + Data for Science with Russ Poldrack
+UID:15ecd5c98b64bc3a1b91ec4e@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: February\nScore: 75\nScore reasons: source_weight:55\; institution_signal:+20\nExcerpt: The AI+Education Summit brings together researchers\, educators\, technology leaders\, policymakers and philanthropic supporters to shape how evidence guides the future of learning in the AI era. Marlowe | AI + Data for Science with Łukasz Dęb
+DTEND:20270217T093000Z
+LOCATION:February
+DTSTART:20270217T080000Z
+SUMMARY:[AI] Marlowe | AI + Data for Science with Łukasz Dębowski
+UID:09c9de7975e8f6f83967331a@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:60\; high_impact:+50\; institution_signal:+20\nExcerpt: 20 July 2027 Wellbeing: Supporting Ourselves and Others EDI This interactive workshop helps PhD researchers and postdocs build practical tools for managing their own mental and emotional wellbeing while supporting students\, peers\, and colle
@@ -141,5 +173,13 @@ DTEND:20270215T003000Z
 DTSTART:20270214T230000Z
 SUMMARY:[Quantum] Inclusive Leadership
 UID:9ae86331ea3b5460e7711c29@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: TUM Natural Sciences Events\nSource URL: https://www.nat.tum.de/en/nat/latest/events/\nEvent URL: https://campus.tum.de/tumonline/LV_TX.wbDisplayTerminDoc?pTerminDocNr=36513\nOnline URL: \nSpeaker: Dr. Stephan Thaler (Terray Therapeutics\, Toronto)\nAffiliation: \nLocation: MIBE E.126\nScore: 90\nScore reasons: source_weight:20\; topic_bonus:+30:artificial intelligence\; topic_bonus:+25:medicine\; local_bonus:+15\nExcerpt: as part of Seminar of the Atomistic Modeling Center Speaker: Dr. Stephan Thaler (Terray Therapeutics\, Toronto)
+DTEND:20261215T110000Z
+LOCATION:MIBE E.126
+DTSTART:20261215T090000Z
+SUMMARY:[AI] Molecular modeling and machine learning for autonomous drug discovery — Dr. Stephan Thaler (Terray Therapeutics\, Toronto)
+UID:351d50dd748d16e8229c3773@tum-les-calendar
 END:VEVENT
 END:VCALENDAR
