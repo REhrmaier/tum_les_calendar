@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:tum-les-calendar
 BEGIN:VEVENT
-DESCRIPTION:Source: TUM SEEM\nSource URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nEvent URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nOnline URL: \nSpeaker: October 27\, 2026\, 11:30\nAffiliation: Eline Schoonjans\nLocation: Playing with fire: Carbon prices and the waste management trade-off\nScore: 100\nScore reasons: source_weight:60\; high_impact:+50\; local_bonus:+15\nExcerpt: Speaker: October 27\, 2026\, 11:30. Affiliation: Eline Schoonjans. Playing with fire: Carbon prices and the waste management trade-off
-DTEND:25441210T003000Z
-LOCATION:Playing with fire: Carbon prices and the waste management trade-off
-DTSTART:25441209T230000Z
-SUMMARY:[General High Impact] ZEW Mannheim — October 27\, 2026\, 11:30
-UID:d23e67064a2edab614953faf@tum-les-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 80\nScore reasons: source_weight:60\; institution_signal:+20\nExcerpt: 3 May 2027 Gender and Science: Why and How Does Their Interplay Matter? EDI Prof. Dr. Paula Irene Villa Braslavskys research explores gender\, science and technology\, the body\, biopolitics\, care\, and social inequality\, with a particular inte
 DTEND:20270502T233000Z
 DTSTART:20270502T220000Z
@@ -104,7 +96,7 @@ BEGIN:VEVENT
 DESCRIPTION:Source: MIT CSAIL Events\nSource URL: https://www.csail.mit.edu/events\nEvent URL: https://www.csail.mit.edu/events\nOnline URL: https://www.csail.mit.edu/events\nSpeaker: \nAffiliation: \nLocation: \nScore: 70\nScore reasons: source_weight:55\; institution_signal:+20\; online_bonus:+20\; penalty:-25:exam\nExcerpt: Interpreting and Improving Diffusion Models Abstract:In this talk\, I argue that combining simple mathematical models with real deep neural networks builds intuition that leads directly to better&nbsp\; generative algorithms. Across four part
 DTEND:20261214T200000Z
 DTSTART:20261214T190000Z
-SUMMARY:[Math] Interpreting and Improving Diffusion Models
+SUMMARY:[General High Impact] Interpreting and Improving Diffusion Models
 UID:b0862260a2d15f545397c5ab@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
@@ -158,6 +150,21 @@ DTEND:20270325T003000Z
 DTSTART:20270324T230000Z
 SUMMARY:[Quantum] SimQuDyn 2026 Conference
 UID:92ff555fe03701871eb6a9bc@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: TUM SEEM\nSource URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nEvent URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nOnline URL: \nSpeaker: October 27\, 2026\, 11:30\nAffiliation: Eline Schoonjans\nLocation: Playing with fire: Carbon prices and the waste management trade-off\nScore: 100\nScore reasons: source_weight:60\; high_impact:+50\; local_bonus:+15\nExcerpt: Speaker: October 27\, 2026\, 11:30. Affiliation: Eline Schoonjans. Playing with fire: Carbon prices and the waste management trade-off
+DTEND:25441212T003000Z
+LOCATION:Playing with fire: Carbon prices and the waste management trade-off
+DTSTART:25441211T230000Z
+SUMMARY:[General High Impact] ZEW Mannheim — October 27\, 2026\, 11:30
+UID:9a1754d45f981d3aa50e83f3@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: MIT CSAIL Events\nSource URL: https://www.csail.mit.edu/events\nEvent URL: https://www.csail.mit.edu/events\nOnline URL: https://www.csail.mit.edu/events\nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:55\; topic_bonus:+35:energy system\; topic_bonus:+30:artificial intelligence\; high_impact:+50\; institution_signal:+20\; online_bonus:+20\; penalty:-25:exam\nExcerpt: Reasoning under Uncertainty in Language Models Virtual Link: https://mit.zoom.us/j/4710687618?omn=93763076087Location: 45-792Abstract:When language models reason\, they sample from a distribution over possible reasoning trajectories\, but sta
+DTEND:20261216T170000Z
+DTSTART:20261216T150000Z
+SUMMARY:[AI] Reasoning under Uncertainty in Language Models Virtual Link: https://mit.zoom.us/j/4710687618?omn=93763076087
+UID:ec0ce1dd7c53b38bc98d2ffd@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:60\; topic_bonus:+30:quantum\; institution_signal:+20\; local_bonus:+15\; penalty:-15:weak_title_no_speaker\nExcerpt: 15 February 2027 Inclusive Leadership EDI In this interactive workshop\, participants will explore how unconscious bias\, privilege\, and structural inequalities influence everyday experiences in academia. Read More 8 March 2027 Mentoring Prog
