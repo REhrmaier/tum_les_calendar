@@ -9,6 +9,22 @@ SUMMARY:[Quantum] Gender and Science: Why and How Does Their Interplay Matter?
 UID:f02b43fa106a0939cb7664f5@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Source: TUM SEEM\nSource URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nEvent URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nOnline URL: \nSpeaker: October 27\, 2026\, 11:30\nAffiliation: Eline Schoonjans\nLocation: Playing with fire: Carbon prices and the waste management trade-off\nScore: 100\nScore reasons: source_weight:60\; high_impact:+50\; local_bonus:+15\nExcerpt: Speaker: October 27\, 2026\, 11:30. Affiliation: Eline Schoonjans. Playing with fire: Carbon prices and the waste management trade-off
+DTEND:25441216T003000Z
+LOCATION:Playing with fire: Carbon prices and the waste management trade-off
+DTSTART:25441215T230000Z
+SUMMARY:[General High Impact] ZEW Mannheim — October 27\, 2026\, 11:30
+UID:95dd65a2811193395017eb65@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Source: TUM IAS Wednesday Coffee Talks\nSource URL: https://www.ias.tum.de/ias/news-events-insights/events/tum-ias-wednesday-coffee-talks/\nEvent URL: https://www.ias.tum.de/ias/news-events-insights/events/tum-ias-wednesday-coffee-talks/\nOnline URL: https://www.ias.tum.de/ias/news-events-insights/events/tum-ias-wednesday-coffee-talks/\nSpeaker: Prof. Elisa Resconi\nAffiliation: \nLocation: Online\nScore: 100\nScore reasons: source_weight:65\; high_impact:+50\; institution_signal:+20\; online_bonus:+20\; local_bonus:+15\nExcerpt: Scientists Meet Scientists – TUM-IAS Wednesday Coffee Talk by Prof. Elisa Resconi on “The 2026 Nobel Prize in Physics: IceCube and the Birth of Neutrino Astronomy”
+DTEND:20270203T130000Z
+LOCATION:Online
+DTSTART:20270203T120000Z
+SUMMARY:[Physics] The 2026 Nobel Prize in Physics: IceCube and the Birth of Neutrino Astronomy — Prof. Elisa Resconi
+UID:979799256586d9eb958a95a9@tum-les-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Source: Stanford HAI Events Main\nSource URL: https://hai.stanford.edu/events\nEvent URL: https://hai.stanford.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: February\nScore: 75\nScore reasons: source_weight:55\; institution_signal:+20\nExcerpt: Sessions run Wednesdays from 4:30–5:30 PM in CoDa E160. Each session features a different Stanford speaker\; talk titles are announced by the organizers. Marlowe | AI + Data for Science with Emily B. Fox Feb 10\, 2027 February 10 2027 Session
 DTEND:20270210T093000Z
 LOCATION:February
@@ -70,13 +86,6 @@ SUMMARY:[General High Impact] EINLADUNG: 11. Wissenstransfer der Geothermie-Alli
 UID:e308b0d22a7d858ae805fc83@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Source: MIT CSAIL Events\nSource URL: https://www.csail.mit.edu/events\nEvent URL: https://www.csail.mit.edu/events\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:55\; high_impact:+50\; institution_signal:+20\nExcerpt: Tutte’s Embedding Theorem in All Dimensions Abstract:Tutte's embedding theorem\, in the form given by Floater\, says that a triangulated disk mapped to the plane with convex boundary is embedded if and only if every interior vertex is a conve
-DTEND:20261215T200000Z
-DTSTART:20261215T183000Z
-SUMMARY:[Math] Tutte’s Embedding Theorem in All Dimensions
-UID:e85e3e39ba6268fdbfeb7b28@tum-les-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:60\; topic_bonus:+30:quantum\; local_bonus:+15\nExcerpt: 8 March 2027 Mentoring Program 2027: You Belong in Quantum EDI Workshop for the Mentoring Program 2027 cohort Read More 22 March - 25 March 2027 SimQuDyn 2026 Conference Events | Conferences
 DTEND:20270308T003000Z
 DTSTART:20270307T230000Z
@@ -129,33 +138,10 @@ SUMMARY:[Quantum] SimQuDyn 2026 Conference
 UID:92ff555fe03701871eb6a9bc@tum-les-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Source: MIT CSAIL Events\nSource URL: https://www.csail.mit.edu/events\nEvent URL: https://www.csail.mit.edu/events\nOnline URL: https://www.csail.mit.edu/events\nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:55\; topic_bonus:+35:energy system\; topic_bonus:+30:artificial intelligence\; high_impact:+50\; institution_signal:+20\; online_bonus:+20\; penalty:-25:exam\nExcerpt: Reasoning under Uncertainty in Language Models Virtual Link: https://mit.zoom.us/j/4710687618?omn=93763076087Location: 45-792Abstract:When language models reason\, they sample from a distribution over possible reasoning trajectories\, but sta
-DTEND:20261216T170000Z
-DTSTART:20261216T150000Z
-SUMMARY:[AI] Reasoning under Uncertainty in Language Models Virtual Link: https://mit.zoom.us/j/4710687618?omn=93763076087
-UID:ec0ce1dd7c53b38bc98d2ffd@tum-les-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Source: MCQST Events\nSource URL: https://www.mcqst.de/news-and-events/events/\nEvent URL: https://www.mcqst.de/news-and-events/events/\nOnline URL: \nSpeaker: \nAffiliation: \nLocation: \nScore: 100\nScore reasons: source_weight:60\; topic_bonus:+30:quantum\; institution_signal:+20\; local_bonus:+15\; penalty:-15:weak_title_no_speaker\nExcerpt: 15 February 2027 Inclusive Leadership EDI In this interactive workshop\, participants will explore how unconscious bias\, privilege\, and structural inequalities influence everyday experiences in academia. Read More 8 March 2027 Mentoring Prog
 DTEND:20270215T003000Z
 DTSTART:20270214T230000Z
 SUMMARY:[Quantum] Inclusive Leadership
 UID:9ae86331ea3b5460e7711c29@tum-les-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: TUM Natural Sciences Events\nSource URL: https://www.nat.tum.de/en/nat/latest/events/\nEvent URL: https://campus.tum.de/tumonline/LV_TX.wbDisplayTerminDoc?pTerminDocNr=36513\nOnline URL: \nSpeaker: Dr. Stephan Thaler (Terray Therapeutics\, Toronto)\nAffiliation: \nLocation: MIBE E.126\nScore: 90\nScore reasons: source_weight:20\; topic_bonus:+30:artificial intelligence\; topic_bonus:+25:medicine\; local_bonus:+15\nExcerpt: as part of Seminar of the Atomistic Modeling Center Speaker: Dr. Stephan Thaler (Terray Therapeutics\, Toronto)
-DTEND:20261215T110000Z
-LOCATION:MIBE E.126
-DTSTART:20261215T090000Z
-SUMMARY:[AI] Molecular modeling and machine learning for autonomous drug discovery — Dr. Stephan Thaler (Terray Therapeutics\, Toronto)
-UID:351d50dd748d16e8229c3773@tum-les-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: TUM SEEM\nSource URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nEvent URL: https://www.ep.mgt.tum.de/cem/seem-seminar/\nOnline URL: \nSpeaker: October 27\, 2026\, 11:30\nAffiliation: Eline Schoonjans\nLocation: Playing with fire: Carbon prices and the waste management trade-off\nScore: 100\nScore reasons: source_weight:60\; high_impact:+50\; local_bonus:+15\nExcerpt: Speaker: October 27\, 2026\, 11:30. Affiliation: Eline Schoonjans. Playing with fire: Carbon prices and the waste management trade-off
-DTEND:25441215T003000Z
-LOCATION:Playing with fire: Carbon prices and the waste management trade-off
-DTSTART:25441214T230000Z
-SUMMARY:[General High Impact] ZEW Mannheim — October 27\, 2026\, 11:30
-UID:874ec5565c37764770338c4c@tum-les-calendar
 END:VEVENT
 END:VCALENDAR
