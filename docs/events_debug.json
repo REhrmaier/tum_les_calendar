@@ -75,6 +75,31 @@
     "reject_reasons": []
   },
   {
+    "title": "Wissenschaft fÃ¼r jedermann: Existiert der Mond ungesehen? Quantenwelt zum Anfassen",
+    "start": "2027-02-03T00:00:00+01:00",
+    "end": null,
+    "timezone": "Europe/Berlin",
+    "speaker": null,
+    "affiliation": null,
+    "location": null,
+    "online_url": null,
+    "source_name": "MCQST Events",
+    "source_url": "https://www.mcqst.de/news-and-events/events/",
+    "event_url": "https://www.mcqst.de/news-and-events/events/",
+    "description": "3 February 2027 Wissenschaft fÃ¼r jedermann: Existiert der Mond ungesehen? Quantenwelt zum Anfassen Events | Public Events Ãffentlicher Vortrag von Alexander Holleitner (TUM): Existiert der Mond ungesehen? Quantenwelt zum Anfassen Read More 11 February 2027 Mentoring Program 2027: Kick-Off Workshop EDI Workshop for the Mentoring Program 2027 cohort.",
+    "categories": [
+      "Quantum"
+    ],
+    "score": 75,
+    "score_reasons": [
+      "source_weight:60",
+      "local_bonus:+15"
+    ],
+    "uid_seed": "MCQST Events|Wissenschaft fÃ¼r jedermann: Existiert der Mond ungesehen? Quantenwelt zum Anfassen|2027-02-03T00:00:00+01:00",
+    "include": true,
+    "reject_reasons": []
+  },
+  {
     "title": "The 2026 Nobel Prize in Physics: IceCube and the Birth of Neutrino Astronomy",
     "start": "2027-02-03T13:00:00+01:00",
     "end": "2027-02-03T14:00:00+01:00",
@@ -311,31 +336,6 @@
     "reject_reasons": []
   },
   {
-    "title": "Conflict Regulation and Leading Difficult Conversations in Academia",
-    "start": "2027-04-07T00:00:00+02:00",
-    "end": null,
-    "timezone": "Europe/Berlin",
-    "speaker": null,
-    "affiliation": null,
-    "location": null,
-    "online_url": null,
-    "source_name": "MCQST Events",
-    "source_url": "https://www.mcqst.de/news-and-events/events/",
-    "event_url": "https://www.mcqst.de/news-and-events/events/",
-    "description": "7 April 2027 Conflict Regulation and Leading Difficult Conversations in Academia EDI This interactive workshop equips doctoral researchers and postdocs with practical tools to approach challenging conversations constructively and confidently. Read More 3 May 2027 Gender and Science: Why and How Does Their Interplay Matter? EDI Prof. Dr. Paula Irene Villa Braslavskys research explores gender, science and technology, the body, biopolitics, care, and social inequality, with a particular interest in the intersections of sex, gender, and scientific knowledge. Read More",
-    "categories": [
-      "Quantum"
-    ],
-    "score": 100,
-    "score_reasons": [
-      "source_weight:60",
-      "high_impact:+50"
-    ],
-    "uid_seed": "MCQST Events|Conflict Regulation and Leading Difficult Conversations in Academia|2027-04-07T00:00:00+02:00",
-    "include": true,
-    "reject_reasons": []
-  },
-  {
     "title": "Gender and Science: Why and How Does Their Interplay Matter?",
     "start": "2027-05-03T00:00:00+02:00",
     "end": null,
@@ -465,7 +465,7 @@
   },
   {
     "title": "ZEW Mannheim",
-    "start": "2544-12-17T00:00:00+01:00",
+    "start": "2544-12-18T00:00:00+01:00",
     "end": null,
     "timezone": "Europe/Berlin",
     "speaker": "October 27, 2026, 11:30",
@@ -485,7 +485,7 @@
       "high_impact:+50",
       "local_bonus:+15"
     ],
-    "uid_seed": "TUM SEEM|ZEW Mannheim|2544-12-17T00:00:00+01:00",
+    "uid_seed": "TUM SEEM|ZEW Mannheim|2544-12-18T00:00:00+01:00",
     "include": true,
     "reject_reasons": []
   }
